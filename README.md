@@ -12,8 +12,3 @@ Frontend developer building modern web applications with TypeScript and React.<b
 ![](https://streak-stats.demolab.com/?user=idarigan&theme=dracula&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=idarigan&theme=dracula&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
----
-[![](https://komarev.com/ghpvc/?username=idarigan&icon=3&color=6)](https://visitcount.itsvg.in)
-
-  ## 💰 You can help me by Donating
-  [![Ko-Fi](https://img.shields.io/badge/Ko--fi-F16061?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/darigan) 
